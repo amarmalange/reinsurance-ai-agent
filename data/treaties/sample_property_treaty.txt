@@ -1,0 +1,45 @@
+
+TREATY DOCUMENT
+Document ID: PROP-QS-2026-001
+Treaty Name: Sample Property Quota Share Treaty
+Status: Fictional Demonstration Data
+
+1. PARTIES
+Cedant: ABC General Insurance Ltd.
+Reinsurer: Global Reinsurance Partners Ltd.
+
+2. BUSINESS COVERED
+This treaty covers eligible property insurance business
+underwritten by the Cedant within India.
+
+3. TREATY TYPE
+Quota Share Reinsurance.
+
+4. CESSION PERCENTAGE
+The Cedant cedes 30% of eligible premiums and losses
+to the Reinsurer.
+
+5. RETENTION
+The Cedant retains 70% of eligible premiums and losses.
+
+6. TREATY PERIOD
+Effective Date: 01 January 2026
+Expiry Date: 31 December 2026
+
+7. EXCLUSIONS
+This treaty excludes:
+- Nuclear risks.
+- War and terrorism risks.
+- Business specifically excluded by written agreement.
+
+8. CLAIMS
+Covered claims shall be shared according to the
+30% cession and subject to the treaty terms.
+
+9. LIMITS
+The monetary treaty limit is not specified in this
+demonstration document.
+
+10. IMPORTANT NOTE
+This document is fictional and created only for
+AI engineering demonstration purposes.
